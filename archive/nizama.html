@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nizama — Nithya Sunkara Indlamuri</title>
+  <meta name="description" content="Nizama is a Chrome extension that records your research trail, saves quotes and notes, scores source trust, and keeps everything on one searchable board." />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/archive.css" />
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+<div class="progress-bar"></div>
+
+<!-- ════ FIXED HEADER — breaking strip + nav ════ -->
+<nav class="site-nav" id="site-nav">
+  <div class="breaking-strip">
+    <span class="breaking-tag"><span class="breaking-dot"></span>Right now</span>
+    <div class="breaking-track-wrap"><div class="breaking-track" id="breaking-track"></div></div>
+  </div>
+  <div class="nav-top">
+    <a href="../index.html" class="nav-logo-wrap">
+      <span class="nav-logo-text">BY <strong>NITHYA</strong></span>
+    </a>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">☰</button>
+    <div class="nav-links-wrap" id="nav-links-wrap">
+      <div class="nav-link has-drop">
+        Work
+        <div class="nav-dropdown">
+          <a href="../archive.html" class="nav-dropdown-featured">PROJECTS</a>
+          <a href="../gallery.html">Film / Photo</a>
+        </div>
+      </div>
+      <a href="../nijam.html" class="nav-link nijam-link">నిజము [Nijam]</a>
+      <a href="../about.html" class="nav-link">About</a>
+      <a href="mailto:nithya.indla8@gmail.com" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-dateline-wrap"><div class="nav-dateline"></div></div>
+  </div>
+</nav>
+
+<!-- ════ HERO ════ -->
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <p class="page-hero-eyebrow">Tool · Chrome Extension · Beta v0.4</p>
+    <h1 class="page-hero-title" style="font-size:clamp(40px,7vw,96px);">
+      NIZ<em>AMA</em>
+    </h1>
+
+    <div class="expand-meta" style="margin-top:28px; border:none; padding:0; max-width:640px;">
+      <span class="expand-meta-item"><span class="expand-meta-label">Who</span>Product Engineer</span>
+      <span class="expand-meta-item"><span class="expand-meta-label">When</span>2026 – Present</span>
+      <span class="expand-meta-item"><span class="expand-meta-label">Where</span>Sunroom Table Multimedia Storytelling Studio · Google Chrome</span>
+    </div>
+  </div>
+</header>
+
+<!-- ════ MAIN ════ -->
+<section class="about-page" style="padding-top:56px;">
+
+  <div style="max-width: 720px;">
+
+    <div class="expand-block expand-why" style="margin-bottom:36px;">
+      <p class="expand-block-label">Why</p>
+      <p style="font-size:22px;">
+        The thousand-tab problem. Too many tabs, information everywhere, and no memory of where a fact came from. I kept losing sources in the middle of a story, so I built the tool I wanted open while reporting.
+      </p>
+    </div>
+
+    <div class="expand-block" style="margin-bottom:32px;">
+      <p class="expand-block-label">What</p>
+      <p style="font-size:16px; line-height:1.8;">
+        Nizama is a Google Chrome extension. When you begin a research session, you name your topic and browse as usual. Nizama records every site you visit and the page that led you there, along with the quotes you save, the notes you take and how useful you found each source. It gives every source a trust score from 1 to 5 and shows the reasons behind it. Then the Bulletin board turns all of it into a searchable repository you can pull up beside your Google Doc. It helps you cite your sources and pick up where you left off. Now you only need one tab open.
+      </p>
+    </div>
+
+    <div class="expand-block" style="margin-bottom:16px;">
+      <p class="expand-block-label">How</p>
+      <p style="font-size:16px; line-height:1.8;">
+        I built the MVP in plain HTML, CSS and JavaScript on Chrome's Manifest V3, so it runs entirely inside the browser and nothing you research leaves your computer. A background worker keeps one record per page and follows each tab separately, so the "came from" trail matches how you actually moved through the web. The trust score is worked out locally from the kind of source a site is (government, journal, newsroom, press release, user post) and what the page itself shows: a byline, a date, links to primary sources, a corrections page. Every point is explained and the reporter can overrule it, because the final call should be a person's, not a number's. The full product moves to React and Node.js while keeping privacy first.
+      </p>
+    </div>
+
+    <div class="services-list" style="margin-bottom:40px;">
+      <span class="service-tag" style="font-size:14px; padding:6px 14px 6px 0; margin-right:14px;">JavaScript</span>
+      <span class="service-tag" style="font-size:14px; padding:6px 14px 6px 0; margin-right:14px;">Chrome Extensions (MV3)</span>
+      <span class="service-tag" style="font-size:14px; padding:6px 14px 6px 0; margin-right:14px;">HTML / CSS</span>
+      <span class="service-tag" style="font-size:14px; padding:6px 14px 6px 0; margin-right:14px;">Journalism</span>
+      <span class="service-tag" style="font-size:14px; padding:6px 14px 6px 0; margin-right:14px;">Research</span>
+    </div>
+
+    <div class="expand-block" style="margin-bottom:40px;">
+      <p class="expand-block-label">What happened</p>
+      <p style="font-size:16px; line-height:1.8;">
+        Nizama v0.4 is a working beta you can install today. To try it: download the .zip below and unzip it. In Chrome, go to Manage Extensions (or type chrome://extensions), turn on Developer mode, click Load unpacked and select the unzipped folder. Then open a new tab, click the nizama pill in the bottom right corner, name your topic and press Begin research. Browse as usual, select text to save a quote, and open the Bulletin board to search, filter, check trust scores and export your citations. The full instructions, with a screenshot for every step, are in the Google Doc below.
+      </p>
+    </div>
+
+  </div>
+
+  <div style="aspect-ratio:16/9; overflow:hidden; margin-bottom:48px; background:var(--paper-dark); max-width:900px;">
+    <img src="../assets/images/proj-nizama.jpg" alt="The Nizama bulletin board showing a research session with sources, notes, saved quotes and trust scores." style="width:100%;height:100%;object-fit:cover;" />
+  </div>
+
+  <div style="aspect-ratio:3/4; overflow:hidden; margin-bottom:48px; background:var(--paper-dark); max-width:900px;">
+    <iframe src="https://docs.google.com/document/d/1Ja3YWVtRYvjb_zKffJ9NEfRCQO5TF21TGJ6IwwAsKac/preview" title="Nizama: A Research Tool, instructions" style="width:100%;height:100%;border:0;"></iframe>
+  </div>
+
+  <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:60px;">
+    <a href="../assets/downloads/nizama-mvp-v0.4.zip" class="btn btn-solid" download>Download Nizama ↓</a>
+    <a href="https://docs.google.com/document/d/1Ja3YWVtRYvjb_zKffJ9NEfRCQO5TF21TGJ6IwwAsKac/edit?tab=t.0" class="btn btn-outline" target="_blank" rel="noopener">Instructions Doc ↗</a>
+    <a href="../archive.html" class="btn btn-outline">← Back to Projects</a>
+  </div>
+
+</section>
+
+<!-- ════ FOOTER ════ -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-masthead">GET IN<br><em>TOUCH</em></div>
+      <p class="footer-tagline">Journalist · Filmmaker · Engineer<br>Chapel Hill, NC</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links-list">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../archive.html">Work</a></li>
+        <li><a href="../nijam.html">నిజము [Nijam]</a></li>
+        <li><a href="../about.html">About</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Connect</div>
+      <ul class="footer-links-list">
+        <li><a href="mailto:nithya.indla8@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/nithya-ind/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Nithya Sunkara Indlamuri © 2026</span>
+    <a href="#" class="back-to-top">↑ Back to top</a>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+<script src="../js/transitions.js"></script>
+</body>
+</html>
